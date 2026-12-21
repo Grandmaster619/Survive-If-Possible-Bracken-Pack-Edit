@@ -6,7 +6,7 @@ loot give @s loot bracken:item/ability_books/flying_boat
 loot give @s loot bracken:item/ability_books/frostlock
 loot give @s loot bracken:item/ability_books/great_nullifier
 loot give @s loot bracken:item/ability_books/iron_golem
-loot give @s loot bracken:item/ability_books/kill
+
 loot give @s loot bracken:item/ability_books/travel_call
 loot give @s loot bracken:item/ability_books/mass_heal
 loot give @s loot bracken:item/ability_books/returning_tides
@@ -17,6 +17,5 @@ loot give @s loot bracken:item/ability_books/world_soar
 loot give @s loot bracken:item/ability_books/worm_toothed_burrower
 loot give @s loot bracken:item/ability_books/scatterstorm
 loot give @s loot bracken:item/ability_books/magnificent_mansion
-loot give @s loot bracken:item/ability_books/void_pull
 
-loot give @s loot bracken:item/ability_books/summon_lightning
+loot give @s loot bracken:item/ability_books/void_pull

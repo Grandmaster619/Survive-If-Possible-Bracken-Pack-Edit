@@ -1,1 +1,6 @@
-{"values": ["#minecraft:universal", "bracken:pax_day"]}
+{
+  "values": [
+    "#minecraft:universal",
+    "bracken:pax_day"
+  ]
+}

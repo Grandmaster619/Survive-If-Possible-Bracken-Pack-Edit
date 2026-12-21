@@ -1,1 +1,8 @@
-{"values": ["minecraft:ender_pearl", "minecraft:magic", "minecraft:indirect_magic", "minecraft:lightning_bolt"]}
+{
+	"values": [
+		"minecraft:ender_pearl",
+		"minecraft:magic",
+		"minecraft:indirect_magic",
+		"minecraft:lightning_bolt"
+	]
+}

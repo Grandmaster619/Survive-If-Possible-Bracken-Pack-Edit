@@ -1,1 +1,57 @@
-{"pools": [{"rolls": 1, "entries": [{"type": "minecraft:item", "name": "minecraft:fishing_rod", "functions": [{"function": "minecraft:set_name", "name": "Null", "target": "item_name"}, {"function": "minecraft:set_lore", "lore": [{"translate": "bracken.binary.null_lore", "fallback": "00111011 00101001", "color": "#AAAAAA", "italic": false}], "entity": "this", "mode": "insert"}, {"function": "minecraft:set_components", "components": {"minecraft:item_model": "bracken:null"}}, {"function": "minecraft:set_attributes", "modifiers": [{"id": "bracken:null", "attribute": "minecraft:luck", "operation": "add_value", "amount": 11, "slot": ["mainhand"]}, {"id": "bracken:null", "attribute": "minecraft:attack_speed", "operation": "add_value", "amount": -0.12, "slot": ["mainhand"]}]}, {"function": "minecraft:set_enchantments", "enchantments": {"minecraft:luck_of_the_sea": 11, "minecraft:lure": 3, "minecraft:looting": 5}}, {"function": "minecraft:toggle_tooltips", "toggles": {"minecraft:attribute_modifiers": false}}]}]}]}
+{
+	"pools": [{
+		"rolls": 1,
+		"entries": [{
+			"type": "item",
+			"name": "minecraft:fishing_rod",
+			"functions": [{
+				"function": "minecraft:set_name",
+				"target": "item_name",
+				"name": "Null"
+			},{
+				"function": "minecraft:set_lore",
+				"entity": "this",
+				"lore": [{
+					"translate": "bracken.binary.null_lore",
+					"fallback": "00111011 00101001",
+					"color": "gray",
+					"italic": false
+				}],
+				"mode": "insert"
+			},
+			{
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:repair_cost": 1000000000
+              }
+            },{
+				"function": "minecraft:set_components",
+				"components": {
+					"minecraft:item_model": "bracken:null"
+				}
+			},{
+				"function": "minecraft:set_attributes",
+				"modifiers": [{
+					"attribute": "minecraft:attack_speed",
+					"id": "bracken:null",
+					"amount": -0.12,
+					"operation": "add_value",
+					"slot": "offhand"
+				},{
+					"attribute": "minecraft:luck",
+					"id": "bracken:null",
+					"amount": 11,
+					"operation": "add_value",
+					"slot": "mainhand"
+				}]
+			},{
+				"function": "minecraft:set_enchantments",
+				"enchantments": {
+					"minecraft:luck_of_the_sea": 11,
+					"minecraft:lure": 3,
+					"minecraft:looting": 5
+				}
+			}]
+		}]
+	}]
+}

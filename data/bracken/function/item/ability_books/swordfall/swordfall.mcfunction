@@ -10,4 +10,4 @@ tellraw @s ["",{"selector":"@s"},{"translate":" generated [SWORDFALL]"}]
 scoreboard players set @s bp.giant 240
 scoreboard players set @s bp.cooldown 20
 
-experience add @s -12 levels
+experience add @s -24 levels

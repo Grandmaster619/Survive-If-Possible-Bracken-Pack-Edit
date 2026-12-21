@@ -13,6 +13,6 @@ particle minecraft:end_rod ~ ~ ~ 5 5 5 0.01 200
 tag @a[distance=..10] remove bp.sparked
 tellraw @s ["",{"selector":"@s"},{"translate":" used [GREAT NULLIFIER]"}]
 
-experience add @s -2 levels
+experience add @s -11 levels
 scoreboard players set @s bp.cooldown 20
 

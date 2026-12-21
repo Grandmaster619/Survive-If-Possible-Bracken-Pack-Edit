@@ -1,1 +1,14 @@
-{"pools": [{"rolls": 1, "entries": [{"type": "minecraft:loot_table", "value": "bracken:item/panacea/panaspore", "weight": 10}, {"type": "item", "name": "minecraft:gunpowder", "weight": 1}]}, {"rolls": 1, "entries": [{"type": "minecraft:loot_table", "value": "com_tdp:requests/progressive_drops"}]}]}
+{
+	"pools": [{
+		"rolls": 1,
+		"entries": [{
+			"type": "minecraft:loot_table",
+			"value": "bracken:item/panacea/panaspore",
+			"weight": 10
+		},{
+			"type": "item",
+			"name": "minecraft:gunpowder",
+			"weight": 1
+		}]
+	}]
+}

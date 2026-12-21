@@ -1,1 +1,6 @@
-{"condition": "minecraft:location_check", "predicate": {"dimension": "bracken:void"}}
+{
+	"condition": "minecraft:location_check",
+	"predicate": {
+		"dimension": "bracken:void"
+	}
+}

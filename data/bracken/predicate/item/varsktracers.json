@@ -1,1 +1,11 @@
-{"condition": "minecraft:entity_properties", "entity": "this", "predicate": {"equipment": {"feet": {"predicates": {"minecraft:custom_data": "{bp:{id:\"varsktracers\"}}"}}}}}
+{
+	"condition": "minecraft:entity_properties",
+	"entity": "this",
+	"predicate": {
+		"equipment": {
+			"feet": {
+				"predicates": { "minecraft:custom_data": "{bp:{id:\"varsktracers\"}}" }
+			}
+		}
+	}
+}

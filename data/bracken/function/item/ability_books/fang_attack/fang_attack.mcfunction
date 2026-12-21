@@ -11,4 +11,4 @@ function bracken:item/ability_books/fang_attack/summon_fangs
 tellraw @s ["",{"selector":"@s"},{"translate":" used [FANG ATTACK]"}]
 scoreboard players set @s bp.cooldown 10
 
-experience add @s -2 levels
+experience add @s -4 levels

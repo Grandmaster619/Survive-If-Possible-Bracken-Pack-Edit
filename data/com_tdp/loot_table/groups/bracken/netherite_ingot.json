@@ -1,1 +1,0 @@
-{"pools": [{"rolls": 1, "entries": [{"type": "minecraft:item", "name": "minecraft:netherite_ingot", "weight": 4}, {"type": "minecraft:loot_table", "value": "bracken:item/average_weapons/old_world_bronze/ingot"}, {"type": "minecraft:loot_table", "value": "bracken:item/average_weapons/silversteel/ingot"}]}]}

@@ -1,1 +1,6 @@
-{"values": ["#minecraft:universal", "minecraft:early_game"]}
+{
+  "values": [
+    "#minecraft:universal",
+    "minecraft:early_game"
+  ]
+}

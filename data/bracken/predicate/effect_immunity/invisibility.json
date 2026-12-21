@@ -1,1 +1,8 @@
-{"condition": "entity_properties", "entity": "this", "predicate": {"nbt": "{Tags:[\"bp.outlander\"]}", "location": {"dimension": "bracken:sanctum"}}}
+{
+	"condition": "entity_properties",
+	"entity": "this",
+	"predicate": {
+		"nbt": "{Tags:[\"bp.outlander\"]}",
+		"location": { "dimension": "bracken:sanctum" }
+	}
+}

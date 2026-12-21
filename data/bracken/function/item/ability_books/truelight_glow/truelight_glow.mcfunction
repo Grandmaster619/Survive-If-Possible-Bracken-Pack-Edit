@@ -8,5 +8,5 @@ playsound minecraft:block.sculk_shrieker.shriek player @a[distance=..30] ~ ~ ~ 1
 effect give @e[distance=..100] minecraft:glowing 10 0 false
 tellraw @s ["",{"selector":"@s"},{"translate":" generated [TRUELIGHT GLOW]"}]
 
-experience add @s -3 levels
+experience add @s -20 levels
 scoreboard players set @s bp.cooldown 20

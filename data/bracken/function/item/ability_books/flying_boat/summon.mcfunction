@@ -7,4 +7,4 @@ summon minecraft:pale_oak_boat ~ ~ ~ {NoGravity:1b,Glowing:1b,CustomName:{"trans
 
 tellraw @s ["",{"selector":"@s"},{"translate":" generated [FLYING BOAT]"}]
 
-experience add @s -2 levels
+experience add @s -22 levels

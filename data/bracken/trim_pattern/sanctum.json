@@ -1,1 +1,6 @@
-{"asset_id": "bracken:sanctum", "description": {"translate": "trim_pattern.bracken.sanctum"}}
+{
+    "asset_id": "bracken:sanctum",
+    "description": {
+        "translate": "trim_pattern.bracken.sanctum"
+    }
+}

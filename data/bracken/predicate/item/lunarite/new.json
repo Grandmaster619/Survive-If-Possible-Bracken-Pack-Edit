@@ -1,1 +1,4 @@
-{"condition": "minecraft:reference", "name": "bracken:moon/new"}
+{
+    "condition": "minecraft:reference",
+    "name": "bracken:moon/new"
+}

@@ -1,1 +1,6 @@
-{"asset_id": "bracken:dormis", "description": {"translate": "trim_pattern.bracken.dormis"}}
+{
+    "asset_id": "bracken:dormis",
+    "description": {
+        "translate": "trim_pattern.bracken.dormis"
+    }
+}

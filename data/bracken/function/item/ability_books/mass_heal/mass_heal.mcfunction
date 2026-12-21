@@ -11,5 +11,5 @@ effect give @e[distance=..10] minecraft:saturation 1 1 true
 particle minecraft:happy_villager ~ ~ ~ 5 5 5 0.01 1000
 tellraw @s ["",{"selector":"@s"},{"translate":" generated [MASS HEAL]"}]
 
-experience add @s -2 levels
+experience add @s -10 levels
 scoreboard players set @s bp.cooldown 20

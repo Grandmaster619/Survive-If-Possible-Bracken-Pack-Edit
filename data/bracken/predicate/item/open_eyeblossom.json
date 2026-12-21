@@ -1,1 +1,10 @@
-{"condition": "any_of", "terms": [{"condition": "reference", "name": "bracken:item/open_eyeblossom_mainhand"}, {"condition": "reference", "name": "bracken:item/open_eyeblossom_offhand"}]}
+{
+	"condition": "any_of",
+	"terms": [{
+		"condition": "reference",
+		"name": "bracken:item/open_eyeblossom_mainhand"
+	},{
+		"condition": "reference",
+		"name": "bracken:item/open_eyeblossom_offhand"
+	}]
+}

@@ -1,1 +1,8 @@
-{"replace": false, "values": ["minecraft:marker", "minecraft:lightning_bolt", "minecraft:vex"]}
+{
+    "replace": false,
+    "values": [
+        "minecraft:marker",
+        "minecraft:lightning_bolt",
+        "minecraft:vex"
+    ]
+}
