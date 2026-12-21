@@ -3,4 +3,10 @@
 # Creators: Grandmaster
 ##########################################################
 
-execute in bracken:the_underdark align xz positioned ~0.5 247 ~0.5 rotated as @s run function bracken:travel/routes/overworld_to_underdark/request
+execute in bracken:the_underdark run forceload add ~ ~
+execute in bracken:the_underdark align xz run tp @s ~0.5 315 ~0.5
+effect give @s slow_falling 5 2 true
+# execute at @s[gamemode=!spectator] run setblock ~ 242 ~ minecraft:polished_deepslate keep
+execute at @s[gamemode=!spectator] run fill ~ ~1 ~ ~ ~0 ~ air
+advancement grant @s only bracken:und
+execute in bracken:the_underdark run function bracken:remove_forceload

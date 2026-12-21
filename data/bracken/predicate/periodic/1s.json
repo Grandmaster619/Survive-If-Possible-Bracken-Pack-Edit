@@ -1,5 +1,1 @@
-{
-	"condition": "entity_properties",
-	"entity": "this",
-	"predicate": { "periodic_tick": 20 }
-}
+{"condition": "entity_properties", "entity": "this", "predicate": {"periodic_tick": 20}}

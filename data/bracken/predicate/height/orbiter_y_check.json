@@ -1,11 +1,1 @@
-{
-  "condition": "minecraft:location_check",
-  "predicate": {
-    "position": {
-      "y":{
-        "min":240
-      }
-    },
-    "dimension": "bracken:varskspace"
-  }
-}
+{"condition": "minecraft:location_check", "predicate": {"position": {"y": {"min": 240}}, "dimension": "bracken:varskspace"}}

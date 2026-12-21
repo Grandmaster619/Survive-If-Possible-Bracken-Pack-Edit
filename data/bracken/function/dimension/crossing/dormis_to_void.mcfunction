@@ -1,1 +1,2 @@
-execute in bracken:void positioned ~ 240 ~ rotated as @s run function bracken:travel/routes/dormis_to_void/request
+execute in bracken:void run tp @s ~ 240 ~
+advancement grant @s only bracken:dormis/void

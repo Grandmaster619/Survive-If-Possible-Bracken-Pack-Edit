@@ -1,6 +1,1 @@
-{
-	"values": [
-		"minecraft:magic",
-		"minecraft:indirect_magic"
-	]
-}
+{"values": ["minecraft:magic", "minecraft:indirect_magic"]}

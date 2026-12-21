@@ -1,6 +1,1 @@
-{
-	"condition": "minecraft:time_check",
-	"clock": "minecraft:overworld",
-	"value": { "min": 48000, "max": 71999 },
-	"period": 192000
-}
+{"condition": "minecraft:time_check", "clock": "minecraft:overworld", "value": {"min": 48000, "max": 71999}, "period": 192000}

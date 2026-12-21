@@ -1,8 +1,1 @@
-{
-	"id": "bracken.pack",
-	"pack": {
-		"description": "By BrackenStrike!",
-		"min_format": [107,1],
-		"max_format": [107,1]
-	}
-}
+{"pack": {"min_format": [107, 1], "max_format": [107, 1], "description": [{"text": "Bracken Pack with some commissioned tweaks.", "color": "#FFFF55"}, {"translate": "\nby %s", "with": [{"text": "TheDiamondPlayables", "color": "#00BBBB"}], "color": "#737373"}]}}

@@ -1,10 +1,1 @@
-{
-	"condition": "any_of",
-	"terms": [{
-		"condition": "reference",
-		"name": "bracken:item/wither_rose_mainhand"
-	},{
-		"condition": "reference",
-		"name": "bracken:item/wither_rose_offhand"
-	}]
-}
+{"condition": "any_of", "terms": [{"condition": "reference", "name": "bracken:item/wither_rose_mainhand"}, {"condition": "reference", "name": "bracken:item/wither_rose_offhand"}]}

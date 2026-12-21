@@ -222,7 +222,7 @@ loot replace block ~-0 ~ ~ container.4 loot bracken:item/ability_books/flying_bo
 loot replace block ~-0 ~ ~ container.5 loot bracken:item/ability_books/frostlock
 loot replace block ~-0 ~ ~ container.6 loot bracken:item/ability_books/great_nullifier
 loot replace block ~-0 ~ ~ container.7 loot bracken:item/ability_books/iron_golem
-
+loot replace block ~-0 ~ ~ container.8 loot bracken:item/ability_books/kill
 loot replace block ~-0 ~ ~ container.9 loot bracken:item/ability_books/travel_call
 loot replace block ~-0 ~ ~ container.10 loot bracken:item/ability_books/magnificent_mansion
 loot replace block ~-0 ~ ~ container.11 loot bracken:item/ability_books/mass_heal
@@ -625,6 +625,7 @@ loot replace block ~-15 ~ ~ container.3 loot bracken:item/the_faewild/penance_ch
 loot replace block ~-15 ~ ~ container.4 loot bracken:item/the_faewild/penance_leggings
 loot replace block ~-15 ~ ~ container.5 loot bracken:item/tools/bagpipe
 loot replace block ~-15 ~ ~ container.6 loot bracken:item/tools/broken_compass
+loot replace block ~-15 ~ ~ container.7 loot bracken:item/tools/chisel
 loot replace block ~-15 ~ ~ container.8 loot bracken:item/tools/golden_horn
 loot replace block ~-15 ~ ~ container.9 loot bracken:item/tools/paint_brush
 loot replace block ~-15 ~ ~ container.10 loot bracken:item/tools/unruly_compass
