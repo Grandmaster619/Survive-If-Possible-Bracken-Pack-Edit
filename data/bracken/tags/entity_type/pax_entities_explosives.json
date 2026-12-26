@@ -1,9 +1,1 @@
-{
-    "replace": false,
-    "values": [
-        "minecraft:small_fireball",
-        "minecraft:fireball",
-        "minecraft:wither_skull",
-        "minecraft:dragon_fireball"
-    ]
-}
+{"replace": false, "values": ["minecraft:small_fireball", "minecraft:fireball", "minecraft:wither_skull", "minecraft:dragon_fireball"]}

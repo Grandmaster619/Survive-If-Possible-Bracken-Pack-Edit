@@ -1,6 +1,1 @@
-{
-    "asset_id": "bracken:void",
-    "description": {
-        "translate": "trim_pattern.bracken.void"
-    }
-}
+{"asset_id": "bracken:void", "description": {"translate": "trim_pattern.bracken.void"}}

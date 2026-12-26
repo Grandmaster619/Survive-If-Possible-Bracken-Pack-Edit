@@ -1,18 +1,1 @@
-{
-	"criteria": {
-		"requirement": {
-			"trigger": "minecraft:consume_item",
-			"conditions": {
-				"item": {
-					"items": "minecraft:apple",
-					"components": {
-						"minecraft:item_model": "bracken:yakitubba_hide"
-					}
-				}
-			}
-		}
-	},
-	"rewards": {
-		"function": "bracken:item/food/yakitubba_hide"
-	}
-}
+{"criteria": {"requirement": {"trigger": "minecraft:consume_item", "conditions": {"item": {"items": "minecraft:apple", "components": {"minecraft:item_model": "bracken:yakitubba_hide"}}}}}, "rewards": {"function": "bracken:item/food/yakitubba_hide"}}

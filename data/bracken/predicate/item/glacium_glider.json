@@ -1,10 +1,1 @@
-{
-	"condition": "minecraft:entity_properties",
-	"entity": "this",
-	"predicate": {
-		"equipment": { "chest": {
-			"items": "minecraft:elytra",
-			"predicates": { "minecraft:custom_data": {"bp":{"id":"glacium_glider"}} }
-		}}
-	}
-}
+{"condition": "minecraft:entity_properties", "entity": "this", "predicate": {"equipment": {"chest": {"items": "minecraft:elytra", "predicates": {"minecraft:custom_data": {"bp": {"id": "glacium_glider"}}}}}}}

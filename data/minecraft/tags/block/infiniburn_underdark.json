@@ -1,8 +1,1 @@
-{
-  "replace": false,
-  "values": [
-    "sulfur",
-    "netherrack",
-    "magma_block"
-  ]
-}
+{"replace": false, "values": ["sulfur", "netherrack", "magma_block"]}

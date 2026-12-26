@@ -1,11 +1,1 @@
-
-{
-	"condition": "any_of",
-	"terms": [{
-		"condition": "reference",
-		"name": "bracken:item/torchflower_wand"
-	},{
-		"condition": "reference",
-		"name": "bracken:item/torchflower"
-	}]
-}
+{"condition": "any_of", "terms": [{"condition": "reference", "name": "bracken:item/torchflower_wand"}, {"condition": "reference", "name": "bracken:item/torchflower"}]}

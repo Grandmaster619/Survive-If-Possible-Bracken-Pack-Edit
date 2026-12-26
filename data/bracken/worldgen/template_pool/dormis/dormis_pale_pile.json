@@ -1,15 +1,1 @@
-{
-    "name": "pale_pile",
-    "fallback": "minecraft:empty",
-    "elements": [
-        {
-            "weight": 1,
-            "element": {
-                "location": "bracken:dormis/ramothium/pale_pile",
-                "processors": "minecraft:empty",
-                "projection": "rigid",
-                "element_type": "minecraft:single_pool_element"
-            }
-        }
-    ]
-}
+{"name": "pale_pile", "fallback": "minecraft:empty", "elements": [{"weight": 1, "element": {"location": "bracken:dormis/ramothium/pale_pile", "processors": "minecraft:empty", "projection": "rigid", "element_type": "minecraft:single_pool_element"}}]}

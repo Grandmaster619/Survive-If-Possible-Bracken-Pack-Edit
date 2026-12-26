@@ -1,6 +1,1 @@
-{
-    "replace": false,
-    "values": [
-        "bracken:pax_gateway"
-    ]
-}
+{"replace": false, "values": ["bracken:pax_gateway"]}

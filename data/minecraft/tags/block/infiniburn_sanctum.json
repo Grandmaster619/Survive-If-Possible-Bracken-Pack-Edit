@@ -1,8 +1,1 @@
-{
-  "replace": false,
-  "values": [
-    "calcite",
-    "netherrack",
-    "magma_block"
-  ]
-}
+{"replace": false, "values": ["calcite", "netherrack", "magma_block"]}

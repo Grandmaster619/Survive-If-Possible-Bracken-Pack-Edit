@@ -1,14 +1,1 @@
-{
-    "structures": [
-        {
-            "structure": "bracken:custom_mobs/pax_crofter",
-            "weight": 1
-        }
-    ],
-    "placement": {
-        "type": "minecraft:random_spread",
-        "spacing": 18,
-        "separation": 17,
-        "salt": 90129427
-    }
-}
+{"structures": [{"structure": "bracken:custom_mobs/pax_crofter", "weight": 1}], "placement": {"type": "minecraft:random_spread", "spacing": 18, "separation": 17, "salt": 90129427}}
