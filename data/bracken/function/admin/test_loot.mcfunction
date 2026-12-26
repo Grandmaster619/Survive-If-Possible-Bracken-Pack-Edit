@@ -224,15 +224,15 @@ loot replace block ~-0 ~ ~ container.6 loot bracken:item/ability_books/great_nul
 loot replace block ~-0 ~ ~ container.7 loot bracken:item/ability_books/iron_golem
 
 loot replace block ~-0 ~ ~ container.9 loot bracken:item/ability_books/travel_call
-loot replace block ~-0 ~ ~ container.10 loot bracken:item/ability_books/magnificent_mansion
+# loot replace block ~-0 ~ ~ container.10 loot bracken:item/ability_books/magnificent_mansion
 loot replace block ~-0 ~ ~ container.11 loot bracken:item/ability_books/mass_heal
 loot replace block ~-0 ~ ~ container.12 loot bracken:item/ability_books/returning_tides
 loot replace block ~-0 ~ ~ container.13 loot bracken:item/ability_books/scatterstorm
 loot replace block ~-0 ~ ~ container.14 loot bracken:item/ability_books/swordfall
 loot replace block ~-0 ~ ~ container.15 loot bracken:item/ability_books/tetra_slime
 loot replace block ~-0 ~ ~ container.16 loot bracken:item/ability_books/truelight_glow
-loot replace block ~-0 ~ ~ container.17 loot bracken:item/ability_books/void_pull
-loot replace block ~-0 ~ ~ container.18 loot bracken:item/ability_books/world_soar
+# loot replace block ~-0 ~ ~ container.17 loot bracken:item/ability_books/void_pull
+# loot replace block ~-0 ~ ~ container.18 loot bracken:item/ability_books/world_soar
 loot replace block ~-0 ~ ~ container.19 loot bracken:item/ability_books/worm_toothed_burrower
 loot replace block ~-0 ~ ~ container.20 loot bracken:item/articles/bandana
 loot replace block ~-0 ~ ~ container.21 loot bracken:item/articles/blindfold

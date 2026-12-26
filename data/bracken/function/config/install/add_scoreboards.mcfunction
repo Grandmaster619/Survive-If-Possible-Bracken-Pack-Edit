@@ -164,3 +164,5 @@ scoreboard objectives add bp.travel_pending dummy
 scoreboard objectives add bp.travel_anchor dummy
 
 scoreboard objectives add bp.enderling_travel_cd dummy
+
+scoreboard objectives add bp.spawners_broken minecraft.broken:minecraft.spawner

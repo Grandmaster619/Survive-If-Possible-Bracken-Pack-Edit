@@ -9,3 +9,6 @@ execute if entity @s[tag=bp.giant_bat] run return run function bracken:entity/th
 
 ## SMEAGLIN
 execute if predicate bracken:periodic/2t if entity @s[type=piglin,tag=bp.smeaglin] anchored feet run function bracken:entity/the_underdark/smeaglin
+
+## Particle cloud spawned by spawner
+execute if entity @s[tag=bp.heavy_cloud] unless block ~ ~-1 ~ spawner run return run kill @s
